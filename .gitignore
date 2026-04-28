@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime artifacts
+metrics/
+temp_client_data/
+global_model_checkpoints/
+
+# Local datasets (kept outside GitHub)
+Dataset/*
+!Dataset/.gitkeep
+!Dataset/README.md
