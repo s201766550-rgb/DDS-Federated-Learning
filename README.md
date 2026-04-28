@@ -39,7 +39,7 @@ This launches:
 
 ## Multi-Device Run (1 Server + N Clients)
 
-Yes, this code supports running across multiple devices on the same local network (for example: 1 server device + 4 client devices).
+The code supports running across multiple devices on the same local network.
 
 Important:
 
